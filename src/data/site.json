@@ -1,0 +1,255 @@
+{
+  "folder": "PetProducts",
+  "slug": "pet-products",
+  "brand": "TAILS CLUB",
+  "niche": "Pet products",
+  "slogan": "For the whole pack.",
+  "line": "Good things for your favourite little personalities.",
+  "about": "Tails Club is a fictional pet shop for companions with character and the humans who love them.",
+  "tone": "playful",
+  "colors": [
+    "#fff7ea",
+    "#263b3e",
+    "#e88756",
+    "#deeee8"
+  ],
+  "hero": "/media/hero.jpg",
+  "categories": [
+    {
+      "name": "For Dogs",
+      "slug": "for-dogs",
+      "image": "/media/category-0.svg",
+      "description": "Explore our for dogs edit."
+    },
+    {
+      "name": "For Cats",
+      "slug": "for-cats",
+      "image": "/media/category-1.svg",
+      "description": "Explore our for cats edit."
+    },
+    {
+      "name": "Toys",
+      "slug": "toys",
+      "image": "/media/category-2.svg",
+      "description": "Explore our toys edit."
+    },
+    {
+      "name": "Beds",
+      "slug": "beds",
+      "image": "/media/category-3.svg",
+      "description": "Explore our beds edit."
+    },
+    {
+      "name": "Grooming",
+      "slug": "grooming",
+      "image": "/media/category-4.svg",
+      "description": "Explore our grooming edit."
+    },
+    {
+      "name": "Treats",
+      "slug": "treats",
+      "image": "/media/category-5.svg",
+      "description": "Explore our treats edit."
+    }
+  ],
+  "products": [
+    {
+      "name": "Everyday Walk Set",
+      "slug": "everyday-walk-set",
+      "category": "for-dogs",
+      "price": 39,
+      "oldPrice": 47,
+      "badge": "Best seller",
+      "image": "/media/product-0.svg",
+      "description": "A considered everyday walk set for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Cozy Dog Hoodie",
+      "slug": "cozy-dog-hoodie",
+      "category": "for-dogs",
+      "price": 32,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-1.svg",
+      "description": "A considered cozy dog hoodie for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Window Perch",
+      "slug": "window-perch",
+      "category": "for-cats",
+      "price": 49,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-2.svg",
+      "description": "A considered window perch for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Cat Play Tunnel",
+      "slug": "cat-play-tunnel",
+      "category": "for-cats",
+      "price": 35,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-3.svg",
+      "description": "A considered cat play tunnel for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Rope Tug Toy",
+      "slug": "rope-tug-toy",
+      "category": "toys",
+      "price": 16,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-4.svg",
+      "description": "A considered rope tug toy for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Rolling Treat Ball",
+      "slug": "rolling-treat-ball",
+      "category": "toys",
+      "price": 22,
+      "oldPrice": 26,
+      "badge": "Best seller",
+      "image": "/media/product-5.svg",
+      "description": "A considered rolling treat ball for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Soft Nest Bed",
+      "slug": "soft-nest-bed",
+      "category": "beds",
+      "price": 69,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-6.svg",
+      "description": "A considered soft nest bed for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Washable Pet Mat",
+      "slug": "washable-pet-mat",
+      "category": "beds",
+      "price": 44,
+      "oldPrice": null,
+      "badge": "New",
+      "image": "/media/product-7.svg",
+      "description": "A considered washable pet mat for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Gentle Coat Shampoo",
+      "slug": "gentle-coat-shampoo",
+      "category": "grooming",
+      "price": 18,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-8.svg",
+      "description": "A considered gentle coat shampoo for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Daily Grooming Brush",
+      "slug": "daily-grooming-brush",
+      "category": "grooming",
+      "price": 21,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-9.svg",
+      "description": "A considered daily grooming brush for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Salmon Training Bites",
+      "slug": "salmon-training-bites",
+      "category": "treats",
+      "price": 14,
+      "oldPrice": 17,
+      "badge": "Best seller",
+      "image": "/media/product-10.svg",
+      "description": "A considered salmon training bites for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Crunchy Pet Biscuits",
+      "slug": "crunchy-pet-biscuits",
+      "category": "treats",
+      "price": 12,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-11.svg",
+      "description": "A considered crunchy pet biscuits for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a real online store?",
+      "a": "This is a storefront demo with sample products and prices. Checkout and account screens are for demonstration only."
+    },
+    {
+      "q": "Can I place an order?",
+      "a": "You can explore the cart and checkout flow, but no payment or order is submitted."
+    },
+    {
+      "q": "Are these product images and details final?",
+      "a": "No. Product names, prices, and artwork are placeholder content for this niche storefront."
+    },
+    {
+      "q": "How can I contact the store?",
+      "a": "Use the contact page to preview the form. Messages are not sent from this demo."
+    }
+  ]
+}
