@@ -18,37 +18,37 @@
     {
       "name": "For Dogs",
       "slug": "for-dogs",
-      "image": "/media/category-0.svg",
+      "image": "/media/edit-0.webp",
       "description": "Explore our for dogs edit."
     },
     {
       "name": "For Cats",
       "slug": "for-cats",
-      "image": "/media/category-1.svg",
+      "image": "/media/edit-1.webp",
       "description": "Explore our for cats edit."
     },
     {
       "name": "Toys",
       "slug": "toys",
-      "image": "/media/category-2.svg",
+      "image": "/media/edit-2.webp",
       "description": "Explore our toys edit."
     },
     {
       "name": "Beds",
       "slug": "beds",
-      "image": "/media/category-3.svg",
+      "image": "/media/edit-3.webp",
       "description": "Explore our beds edit."
     },
     {
       "name": "Grooming",
       "slug": "grooming",
-      "image": "/media/category-4.svg",
+      "image": "/media/edit-4.webp",
       "description": "Explore our grooming edit."
     },
     {
       "name": "Treats",
       "slug": "treats",
-      "image": "/media/category-5.svg",
+      "image": "/media/edit-5.webp",
       "description": "Explore our treats edit."
     }
   ],
@@ -60,7 +60,7 @@
       "price": 39,
       "oldPrice": 47,
       "badge": "Best seller",
-      "image": "/media/product-0.svg",
+      "image": "/media/edit-0.webp",
       "description": "A considered everyday walk set for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -75,7 +75,7 @@
       "price": 32,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-1.svg",
+      "image": "/media/edit-0.webp",
       "description": "A considered cozy dog hoodie for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -90,7 +90,7 @@
       "price": 49,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-2.svg",
+      "image": "/media/edit-1.webp",
       "description": "A considered window perch for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -105,7 +105,7 @@
       "price": 35,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-3.svg",
+      "image": "/media/edit-1.webp",
       "description": "A considered cat play tunnel for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -120,7 +120,7 @@
       "price": 16,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-4.svg",
+      "image": "/media/edit-2.webp",
       "description": "A considered rope tug toy for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -135,7 +135,7 @@
       "price": 22,
       "oldPrice": 26,
       "badge": "Best seller",
-      "image": "/media/product-5.svg",
+      "image": "/media/edit-2.webp",
       "description": "A considered rolling treat ball for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -150,7 +150,7 @@
       "price": 69,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-6.svg",
+      "image": "/media/edit-3.webp",
       "description": "A considered soft nest bed for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -165,7 +165,7 @@
       "price": 44,
       "oldPrice": null,
       "badge": "New",
-      "image": "/media/product-7.svg",
+      "image": "/media/edit-3.webp",
       "description": "A considered washable pet mat for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -180,7 +180,7 @@
       "price": 18,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-8.svg",
+      "image": "/media/edit-4.webp",
       "description": "A considered gentle coat shampoo for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -195,7 +195,7 @@
       "price": 21,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-9.svg",
+      "image": "/media/edit-4.webp",
       "description": "A considered daily grooming brush for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -210,7 +210,7 @@
       "price": 14,
       "oldPrice": 17,
       "badge": "Best seller",
-      "image": "/media/product-10.svg",
+      "image": "/media/edit-5.webp",
       "description": "A considered salmon training bites for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -225,7 +225,7 @@
       "price": 12,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-11.svg",
+      "image": "/media/edit-5.webp",
       "description": "A considered crunchy pet biscuits for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
